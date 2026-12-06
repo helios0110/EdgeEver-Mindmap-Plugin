@@ -1,0 +1,19 @@
+{
+  "type": "plugin",
+  "id": "dev.jiadi.edgeever-mindmap-preview",
+  "name": "Mermaid MindMap Preview",
+  "version": "1.0.0",
+  "apiVersion": "2",
+  "settingsUi": "host",
+  "description": "Render mermaid mindmap code blocks as a proper radial mind map preview. Select a mindmap code block (or open a note) and run the command from the note toolbar menu.",
+  "locales": {
+    "zh-CN": {
+      "name": "Mermaid 思维导图预览",
+      "description": "将笔记中的 mermaid mindmap 代码块渲染为标准放射状思维导图预览。选中代码块（或直接打开笔记）后，在笔记工具栏菜单运行命令。"
+    }
+  },
+  "platforms": ["web", "desktop"],
+  "permissions": ["editor:read", "notes:read", "ui:commands", "ui:panels", "ui:notices"],
+  "networkHosts": ["cdn.jsdelivr.net"],
+  "entry": "./main.js"
+}
